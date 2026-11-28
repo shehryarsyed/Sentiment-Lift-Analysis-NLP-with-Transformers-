@@ -1,5 +1,7 @@
 Dataset Overview:
 
+The dataset used for this analysis is being kept confidential, along with player names and identifying statistics, in order to respect the privacy of the parties involved.
+
 The analysis covers 9,590 analyzed data points:
 Instagram: 3,190 player-relevant comments 
 Reddit: 2,376 player-relevant comments
