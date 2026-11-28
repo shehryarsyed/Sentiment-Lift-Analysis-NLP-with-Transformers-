@@ -1,16 +1,27 @@
-Dataset Overview:
+Overview of Datasets:
 
-The dataset used for this analysis is being kept confidential, along with player names and identifying statistics, in order to respect the privacy of the parties involved.
+The datasets used for this analysis are being kept confidential, along with player names, social media handles, and identifying statistics, in order to respect the privacy of the parties involved.
 
-The analysis covers 9,590 analyzed data points:
-Instagram: 3,190 player-relevant comments 
-Reddit: 2,376 player-relevant comments
-X: 3,118 player-relevant posts
-Professional news: 906 text units from 40 unique full-text article
+The first dataset covers 9,590 data points draw from :
+
+Instagram comment - 3,190 player-relevant comments 
+Reddit threads - 2,376 player-relevant comments
+X threads - 3,118 player-relevant comments 
+Professional news articles - 906 text units from 50 unique full-text articles
 
 The dataset covers articles and social media discussions from February 2025 to November 2026. 
 
-Each data point was labelled for sentiment toward Player A (positive, neutral, negative or mixed); see Data & Method Notes for how these labels were produced and cross-checked.
+The second dataset covers 2,145 data points drawn from:
+
+Instagram comments - 456 player-relevant comments 
+Reddit threads - 345 player-relevant comments 
+YouTube comments - 675 player-relevant comments 
+X threads - 417 player-relevant comments 
+News articles - 252 text units from 20 unique full-text article
+
+The dataset covers articles and social media discussions from February 2025 to November 2026.
+
+Each data point in both datasets was labelled for sentiment toward Player A (positive, neutral, negative or mixed); see Data & Method Notes for how these labels were produced and cross-checked.
 
 
 Data & Method Notes:
