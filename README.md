@@ -36,4 +36,4 @@ Lift Analysis - Applied lift to see which topics split opinion rather than just 
 
 Comparative Analysis - Compared professional coverage against fan comments by topic, using net sentiment score (% positive minus % negative). Also compared sentiment toward the player with sentiment toward a teammate who was discussed in the same threads, and tracked sentiment over time.
 
-Limitations - Convenience sample from Player A-centred threads and articles: only the comments captured in the source files are included, so results are not representative of all fans. Social media datasets contain multiple comments from single reply feeds from multiple posts.
+Limitations - Convenience sample from player-centred threads and articles: only the comments captured in the source files are included, so results are not representative of all fans. Social media datasets contain multiple comments from single reply feeds from multiple posts.
